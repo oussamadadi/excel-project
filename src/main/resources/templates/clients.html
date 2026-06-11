@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Clients</title>
+</head>
+<body>
+
+<h2>Clients List</h2>
+<div class="table-container">
+<table border="1">
+
+    <tr>
+        <th>categorie</th>
+                    <th>police</th>
+                    <th>numeroSinistreCie</th>
+                    <th>sort</th>
+                    <th>motif</th>
+                    <th>numeroAdhesion</th>
+                    <th>dateConsultation</th>
+                     <th>fraisEngages</th>
+                      <th>baseRemboursement</th>
+                       <th>fraisRembourses</th>
+                    <th>referenceReglement</th>
+                    <th>referenceExterne</th>
+                    <th>dateTraitement</th>
+                    <th>malade</th>
+                    <th>nomDocument</th>
+    </tr>
+
+    <tr th:each="client : ${clients}">
+
+         <td th:text="${c.categorie}"></td>
+    <td th:text="${c.police}"></td>
+    <td th:text="${c.numeroSinistreCie}"></td>
+    <td th:text="${c.sort}"></td>
+    <td th:text="${c.motif}"></td>
+    <td th:text="${c.numeroAdhesion}"></td>
+    <td th:text="${c.dateConsultation}"></td>
+    <td th:text="${c.fraisEngages}"></td>
+    <td th:text="${c.baseRemboursement}"></td>
+    <td th:text="${c.fraisRembourses}"></td>
+    <td th:text="${c.referenceReglement}"></td>
+    <td th:text="${c.referenceExterne}"></td>
+    <td th:text="${c.dateTraitement}"></td>
+    <td th:text="${c.malade}"></td>
+    <td th:text="${c.nomDocument}"></td>
+    </tr>
+
+</table>
+</div>
+</body>
+</html>
